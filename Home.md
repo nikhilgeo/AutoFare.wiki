@@ -19,6 +19,6 @@ This page have version wise feature breakdown and immediate planned features and
 
 
 ### Fun Facts:
-* Version names are after famous Kerala sweets !
-* Motivation for this project: After my vacation @ Mumbai, I touched down at Nedumbassery to find out my only way to nearest bus station is an Auto-rickshaw, no Ola/Uber. The driver charged me more than double for Nedumbassery to Angamaly bus station. I didn't know the standard rates, time when night charge is applicable, how much is the night charge etc. So this app is for people like me, who don't have a clue about the auto fare and who hates numbers when fingers can't handle the math ;).
-* My official Testers/Critics: Piya, Pāmp, Eldho and Bullet Manoj... Love u guys and Thanks a ton !!
+* **Version Names:** Famous Kerala sweets !!
+* **Motivation for this project:** After my vacation @ Mumbai, I touched down at Nedumbassery to find out my only way to nearest bus station is an Auto-rickshaw, no Ola/Uber. The driver charged me more than double for Nedumbassery to Angamaly bus station. I didn't know the standard rates, time when night charge is applicable, how much is the night charge etc. So this app is for people like me, who don't have a clue about the auto fare and who hates numbers when fingers can't handle the math ;).
+* **Official Testers/Critics:** Bullet Manoj, Eldho, Piya and Pāmp... Love u guys and Thanks a ton !!
